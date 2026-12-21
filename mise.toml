@@ -1,0 +1,4 @@
+# Railpack uses mise to install the Python version from .python-version.
+# Python 3.12.7 currently fails mise's GitHub attestation lookup in this build environment.
+[settings]
+python.github_attestations = false
